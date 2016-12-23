@@ -1,1 +1,1 @@
-Welcome to the Mozambique wiki!
+Welcome to the Mozambique Analysis Wiki page.
